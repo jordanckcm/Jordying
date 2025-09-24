@@ -1,0 +1,151 @@
+* {
+    color: black;
+}
+
+body {
+    background-image: url(buildat.jpg);
+    background-size: cover;
+    background-position-y: -150px;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+}
+
+.indexcontainer {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 30px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.indexcontainer_information {
+    background-image: url(background.png);
+    background-size: 800px;
+    background-position: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px;
+}
+
+
+.signup_login_form {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    width: 80%;
+    height: 40px;
+    border-radius: 25px;
+    border: 0px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 80px;
+}
+
+.topbar a {
+    font-family: "Beth Ellen";
+    margin-left: 20px;
+    font-size: 30px;
+    text-decoration: none;
+    color: purple;
+}
+
+.signup_login_form:nth-child(4) {
+    color: white;
+    background: purple;
+}
+
+.signup_login_form:nth-child(5) {
+    margin-top: 5px;
+    background: rgb(243, 243, 243);
+}
+
+.indexcontainer_information h1 {
+    font-family: "Beth Ellen";
+    color: purple;
+    margin-bottom: -20px;
+}
+
+.connectioncontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 40px;
+}
+
+.loginwith_connection {
+    cursor: pointer;
+    width: 40px;
+    border-radius: 50%;
+    height: 100%;
+    border: none;
+}
+
+.divider {
+    width: 80%;
+    height: 1px;
+    background: rgb(216, 216, 216);
+    margin-top: 20px;
+}
+
+.loginwith_connection:nth-child(1) {
+    background-image: url(google.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.loginwith_connection:nth-child(2) {
+    background-image: url(twitter.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.loginwith_connection:nth-child(3) {
+    background-image: url(facebook.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.loginwith_connection:nth-child(4) {
+    background-image: url(instagram.png);
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.indexcontainer_information p {
+    text-align: center;
+    width: 80%;
+}
+
+.indexcontainer_information p:nth-child(1) {
+    font-weight: bold;
+}
+
+.indexcontainer_information p:nth-child(4) {
+    margin-top: 30px;
+}
